@@ -4,5 +4,5 @@ Sitio estático en español sobre prevención, diagnóstico y manejo sanitario d
 
 - Entrada: `index.html`. No requiere compilación, backend, cuenta ni servicios externos para navegar por la portada.
 - Publicación sugerida: GitHub Pages, rama `main`, carpeta raíz.
-- Las fotografías de portada y parcelas son imágenes preexistentes del proyecto [Protección Vegetal](https://github.com/proteccionvegetal/proteccionvegetal), adaptadas al formato WebP. Los iconos de fichas y la composición son originales. No se reutilizaron fotografías, textos ni la marca de Puna Bio.
+- Las imágenes de portada y parcelas se generaron con IA con fines ilustrativos. No documentan ensayos reales de la FCA-UNNE. Los iconos de fichas y la composición son originales. No se reutilizaron fotografías, textos ni la marca de Puna Bio.
 - Recursos: programa de la asignatura de la FCA-UNNE, guía de Protección Vegetal, SENASA y clasificaciones HRAC, FRAC e IRAC.
