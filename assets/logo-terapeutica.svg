@@ -1,28 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="nombre">
-<title id="nombre">Emblema de Terapéutica Vegetal</title>
-<defs>
- <radialGradient id="carbon" cx=".36" cy=".22" r=".86"><stop stop-color="#293844"/><stop offset=".6" stop-color="#11181e"/><stop offset="1" stop-color="#050a0f"/></radialGradient>
- <linearGradient id="steel" x1="0" y1="0" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e1eff5"/><stop offset=".17" stop-color="#717f92"/><stop offset=".52" stop-color="#344550"/><stop offset=".83" stop-color="#101922"/><stop offset="1" stop-color="#566a77"/></linearGradient>
- <linearGradient id="facet" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#708698"/><stop offset=".43" stop-color="#263645"/><stop offset="1" stop-color="#0e141d"/></linearGradient>
- <linearGradient id="edge" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#1f5183"/><stop offset=".46" stop-color="#2c84ff"/><stop offset=".75" stop-color="#7fe9ff"/><stop offset="1" stop-color="#c7f8ff"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#0875ff" stop-opacity=".28"/><stop offset="1" stop-color="#0875ff" stop-opacity="0"/></radialGradient>
- <filter id="glow" x="-.6" y="-.6" width="2.2" height="2.2"><feGaussianBlur stdDeviation="5"/></filter>
-</defs>
-<circle cx="256" cy="256" r="245" fill="#070b10"/>
-<circle cx="256" cy="256" r="230" fill="url(#carbon)" stroke="#495662" stroke-width="2"/>
-<circle cx="256" cy="256" r="219" fill="none" stroke="#202c38" stroke-width="1.5"/>
-<circle cx="256" cy="256" r="174" fill="url(#halo)"/>
-<path d="M40 248A220 220 0 0 1 123 84M378 74a220 220 0 0 1 99 179M348 459a220 220 0 0 1-193-9" fill="none" stroke="#2382ff" opacity=".52" stroke-width="4" filter="url(#glow)"/>
-<path d="M40 248A220 220 0 0 1 123 84M378 74a220 220 0 0 1 99 179M348 459a220 220 0 0 1-193-9" fill="none" stroke="url(#edge)" stroke-width="2.5" stroke-linecap="round"/>
-<g fill="none" stroke="#a4bbcc" stroke-width="2" opacity=".45"><path d="M248 55h16m-8-8v16M248 457h16m-8-8v16M55 248v16m-8-8h16m394-8v16m-8-8h16"/></g>
-<!-- A faceted sprout forms the V; the silver crown and central blade form the T. -->
-<path d="M130 129h246l-41 40h-56v116l-26 102-26-102V169h-61z" fill="#07121e" stroke="#083064" stroke-width="11"/>
-<path d="M130 129h246l-41 40h-56v116l-26 102-26-102V169h-61z" fill="url(#steel)" stroke="#afc0cc" stroke-width="2.1" stroke-linejoin="round"/>
-<path d="M130 129h246l-52 18H151zm123 42h24v114l-24 102z" fill="url(#facet)"/>
-<path d="M120 211c49 4 92 35 128 94 28-57 75-108 145-123-13 70-48 120-123 147l-17 58-23-54c-59-16-103-61-110-122z" fill="#061525" opacity=".65"/>
-<path d="M117 203c58 10 102 43 135 97 28-57 73-102 144-122-13 68-52 122-123 151l-20 58-24-56c-60-17-102-63-112-128z" fill="url(#facet)" stroke="#718594" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M117 203c58 10 102 43 135 97 28-57 73-102 144-122-63 44-107 94-143 209l-24-56z" fill="#2e465b"/>
-<path d="M117 203c58 34 102 74 136 184m143-209c-81 52-121 105-143 209m-5-87c-6-38 4-71 5-119" fill="none" stroke="#0879ff" stroke-width="9" opacity=".85" filter="url(#glow)"/>
-<path d="M117 203c58 34 102 74 136 184m143-209c-81 52-121 105-143 209m-26-218h-61l-36-40" fill="none" stroke="url(#edge)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M162 142h169" fill="none" stroke="#d6e7f2" stroke-opacity=".85" stroke-width="2.6" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title">
+<title id="title">Terapéutica Vegetal: una hoja en el marco de observación</title>
+<defs><linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#95e6a5"/><stop offset="1" stop-color="#ddf77a"/></linearGradient></defs>
+<rect x="1" y="1" width="62" height="62" rx="17" fill="#073b36"/>
+<rect x="1.75" y="1.75" width="60.5" height="60.5" rx="16.25" fill="none" stroke="#7bd8ad" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M26 13h-9a4 4 0 0 0-4 4v9m25 25h9a4 4 0 0 0 4-4v-9" fill="none" stroke="#9edcc2" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M20 42c-2-10 4-20 27-25-1 15-9 27-21 29-3 0-5-1-6-4Z" fill="url(#leaf)"/>
+<path d="M20 46c0-6 7-12 17-19m-10 11-3-7m8 3 6-1" fill="none" stroke="#165d47" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="50" cy="14" r="2.4" fill="#d9f77a"/>
 </svg>
